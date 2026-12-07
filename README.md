@@ -6,7 +6,7 @@
 
 *One girl, different art styles.*
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=23&duration=3500&pause=1000&color=C8A2E8&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning;Turning+Ideas+Into+Code;Creating+Art+Through+Python" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=23&duration=3500&pause=1000&color=C8A2E8&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning;Exploring+Deep+Learning;Turning+Ideas+Into+Code;Creating+Art+Through+Python" />
 
 </div>
 
@@ -19,15 +19,14 @@
 I'm a Computer Science and AI Engineering student interested in the intersection of technology and creativity.
 
 - Exploring Artificial Intelligence & Machine Learning
+- Learning Deep Learning and exploring neural networks
 - Building projects with Python and other technologies
 - Interested in Data Engineering and Software Development
+- Working with HTML, CSS and JavaScript
 - Experimenting with creative coding and digital art
-- Always curious about turning unusual ideas into reality
 
 </td>
 <td width="40%" align="center" valign="middle">
-
-<!-- Replace this with your own artwork or an uploaded GIF -->
 
 <img src="YOUR_ARTWORK_GIF_URL" width="280" alt="My creative work"/>
 
@@ -43,11 +42,15 @@ I'm a Computer Science and AI Engineering student interested in the intersection
 
 **Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,git,github,linux" />
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css" />
 
-**AI, Data & Development**
+**AI, Machine Learning & Deep Learning**
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,django,fastapi,docker" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
+
+**Tools & Development**
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,docker,django,fastapi" />
 
 </div>
 
@@ -118,7 +121,7 @@ For commissions & collaborations:
 
 **artt.coding@gmail.com**
 
-[Instagram](https://www.instagram.com/art.diary_/) · [TikTok](https://www.tiktok.com/@artt.coding)
+[Instagram](https://www.instagram.com/art.diaryy._/) · [TikTok](https://www.tiktok.com/@artt.coding)
 
 <br/>
 
