@@ -29,7 +29,7 @@ I'm a Computer Science and AI Engineering student interested in the intersection
 \<td width="40%" align="center" valign="middle">
 
 \<a href="[https://www.instagram.com/reel/DgndtvPi1Eo/](https://www.instagram.com/reel/DgndtvPi1Eo/)">
-&#x20; \<img src="https://i.ibb.co/BHF8zH4x/IMG-20261207-155659-123.jpg" alt="IMG 20261207 155659 123" border="0">
+&#x20; \<img src="./assets/artwork-reel-cover.jpg" width="280" alt="Creative artwork by Kenza"/>
 \</a>
 
 \<p>\<i>Creative coding · Digital art\</i>\</p>
@@ -87,16 +87,14 @@ Creative coding with Python, transforming code into visual artwork.
 
 An intelligent agriculture project exploring AI and software architecture.
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
 ### Data Quality & Anomaly Detection
 
 Exploring machine learning for anomaly detection in high-volume ETL pipelines.
 
-\</td> \<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
 ### NLP & AI Experiments
 
