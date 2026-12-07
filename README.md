@@ -6,7 +6,7 @@
 
 *One girl, different art styles.*
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=23&duration=3500&pause=1000&color=C8A2E8&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Learning+Autoencoders;Building+AI+Agents;Building+with+Python;Creating+Art+Through+Code" />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=23&duration=3500&pause=1000&color=C8A2E8&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Learning+Autoencoders;Building+AI+Agents;Building+with+Python;Creating+Art+Through+Code" alt="Typing animation" />
 
 </div>
 
