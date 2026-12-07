@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+<div align="center">
 
 # KENZA
 
@@ -6,107 +6,110 @@
 
 *One girl, different art styles.*
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Georgia&size=23&duration=3500&pause=1000&color=C8A2E8&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning;Exploring+Deep+Learning;Building+with+Python;Creating+Art+Through+Code](https://readme-typing-svg.herokuapp.com?font=Georgia\&size=23\&duration=3500\&pause=1000\&color=C8A2E8\&center=true\&vCenter=true\&width=600\&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning;Exploring+Deep+Learning;Building+with+Python;Creating+Art+Through+Code)" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=23&duration=3500&pause=1000&color=C8A2E8&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Learning+Autoencoders;Building+AI+Agents;Building+with+Python;Creating+Art+Through+Code" />
 
-\</div>
+</div>
 
-\<table width="100%">
-\<tr>
-\<td width="60%" valign="middle">
+<table width="100%">
+<tr>
+<td width="60%" valign="middle">
 
 ### About Me
 
 I'm a Computer Science and AI Engineering student interested in the intersection of technology and creativity.
 
-- Exploring Artificial Intelligence & Machine Learning
+- Exploring Artificial Intelligence, Autoencoders & AI Agents
 - Learning Deep Learning and neural networks
 - Exploring Data Engineering and Software Development
 - Working with Python, Java, C++, HTML, CSS and JavaScript
 - A beginner in IoT & Embedded Systems
 - Experimenting with creative coding and digital art
 
-\</td>
-\<td width="40%" align="center" valign="middle">
+</td>
+<td width="40%" align="center" valign="middle">
 
-\<a href="[https://www.instagram.com/reel/DgndtvPi1Eo/](https://www.instagram.com/reel/DgndtvPi1Eo/)">
-&#x20; \<img src="./assets/artwork-reel-cover.jpg" width="280" alt="Creative artwork by Kenza"/>
-\</a>
+<a href="https://www.instagram.com/reel/DgndtvPi1Eo/">
+  <img src="./assets/artwork-reel-cover.jpg" width="280" alt="Creative artwork by Kenza"/>
+</a>
 
-\<p>\<i>Creative coding · Digital art\</i>\</p>
+<p><i>Creative coding · Digital art</i></p>
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### Technologies & Tools
 
 **Programming Languages & Web Development**
 
-\<img src="[https://skillicons.dev/icons?i=python,java,cpp,js,html,css](https://skillicons.dev/icons?i=python,java,cpp,js,html,css)" />
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css" />
 
 **AI, Machine Learning & Deep Learning**
 
-\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
 
 **IoT & Embedded Systems**
 
-\<img src="[https://skillicons.dev/icons?i=arduino,raspberrypi](https://skillicons.dev/icons?i=arduino,raspberrypi)" />
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
 
 **Tools & Development**
 
-\<img src="[https://skillicons.dev/icons?i=git,github,linux,vscode,docker,django,fastapi](https://skillicons.dev/icons?i=git,github,linux,vscode,docker,django,fastapi)" />
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,docker,django,fastapi" />
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### Selected Projects
 
 *Some things I've been building and exploring.*
 
-\</div>
+</div>
 
-\<table width="100%">
-\<tr>
-\<td width="50%" valign="top">
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
 ### Art Diary
 
 Creative coding with Python, transforming code into visual artwork.
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### AgriGuard
 
 An intelligent agriculture project exploring AI and software architecture.
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### Data Quality & Anomaly Detection
 
 Exploring machine learning for anomaly detection in high-volume ETL pipelines.
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### NLP & AI Experiments
 
 Exploring text representation, embeddings and machine learning concepts.
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### Beyond the Code
 
@@ -120,8 +123,8 @@ I enjoy experimenting with creative ideas, turning code into visual experiences,
 
 For commissions & collaborations:
 
-[**artt.coding@gmail.com**](mailto\:artt.coding@gmail.com)
+[**artt.coding@gmail.com**](mailto:artt.coding@gmail.com)
 
 *Building with logic, creating with imagination.*
 
-\</div>
+</div>
