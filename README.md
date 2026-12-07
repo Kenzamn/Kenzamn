@@ -29,7 +29,7 @@ I'm a Computer Science and AI Engineering student interested in the intersection
 <td width="40%" align="center" valign="middle">
 
 <a href="https://www.instagram.com/reel/DgndtvPi1Eo/">
-  <img src="./assets/artwork-reel-cover.jpg" width="280" alt="Creative artwork by Kenza"/>
+  <img src="https://ibb.co/cKVzgKbH" alt="Creative artwork by Kenza"/>
 </a>
 
 <p><i>Creative coding · Digital art</i></p>
