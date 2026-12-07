@@ -6,7 +6,7 @@
 
 *One girl, different art styles.*
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=23&duration=3500&pause=1000&color=C8A2E8&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning;Exploring+Deep+Learning;Turning+Ideas+Into+Code;Creating+Art+Through+Python" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=23&duration=3500&pause=1000&color=C8A2E8&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning;Exploring+Deep+Learning;Building+with+Python;Creating+Art+Through+Code" />
 
 </div>
 
@@ -19,16 +19,20 @@
 I'm a Computer Science and AI Engineering student interested in the intersection of technology and creativity.
 
 - Exploring Artificial Intelligence & Machine Learning
-- Learning Deep Learning and exploring neural networks
-- Building projects with Python and other technologies
-- Interested in Data Engineering and Software Development
-- Working with HTML, CSS and JavaScript
+- Learning Deep Learning and neural networks
+- Exploring Data Engineering and Software Development
+- Working with Python, Java, C++, HTML, CSS and JavaScript
+- A beginner in IoT & Embedded Systems
 - Experimenting with creative coding and digital art
 
 </td>
 <td width="40%" align="center" valign="middle">
 
-<img src="YOUR_ARTWORK_GIF_URL" width="280" alt="My creative work"/>
+<a href="https://www.instagram.com/reel/DgndtvPi1Eo/">
+  <img src="./assets/artwork-reel-cover.jpg" width="280" alt="Creative artwork by Kenza"/>
+</a>
+
+<p><i>Creative coding · Digital art</i></p>
 
 </td>
 </tr>
@@ -40,13 +44,17 @@ I'm a Computer Science and AI Engineering student interested in the intersection
 
 ### Technologies & Tools
 
-**Programming Languages**
+**Programming Languages & Web Development**
 
 <img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css" />
 
 **AI, Machine Learning & Deep Learning**
 
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
+
+**IoT & Embedded Systems**
+
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
 
 **Tools & Development**
 
@@ -59,6 +67,8 @@ I'm a Computer Science and AI Engineering student interested in the intersection
 <div align="center">
 
 ### Selected Projects
+
+*Some things I've been building and exploring.*
 
 </div>
 
@@ -84,7 +94,7 @@ An intelligent agriculture project exploring AI and software architecture.
 
 ### Data Quality & Anomaly Detection
 
-Exploring anomaly detection and machine learning in ETL pipelines.
+Exploring machine learning for anomaly detection in high-volume ETL pipelines.
 
 </td>
 <td width="50%" valign="top">
@@ -101,29 +111,19 @@ Exploring text representation, embeddings and machine learning concepts.
 
 <div align="center">
 
-### GitHub Statistics
+### Beyond the Code
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&title_color=C8A2E8&icon_color=C8A2E8" />
+I enjoy experimenting with creative ideas, turning code into visual experiences, and exploring the artistic side of technology.
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&title_color=C8A2E8" />
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=1a1625&color=C8A2E8&line=A78BFA&point=FFFFFF&area=true&hide_border=true" />
-
-</div>
+[Instagram](https://www.instagram.com/art.diaryy._/) · [TikTok](https://www.tiktok.com/@artt.coding)
 
 ---
-
-<div align="center">
 
 ### Let's Connect
 
 For commissions & collaborations:
 
-**artt.coding@gmail.com**
-
-[Instagram](https://www.instagram.com/art.diaryy._/) · [TikTok](https://www.tiktok.com/@artt.coding)
-
-<br/>
+**[artt.coding@gmail.com](mailto:artt.coding@gmail.com)**
 
 *Building with logic, creating with imagination.*
 
