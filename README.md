@@ -6,7 +6,7 @@
 
 *One girl, different art styles.*
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Georgia&size=23&duration=3500&pause=1000&color=C8A2E8&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Exploring+Autoencoders;Learning+About+AI+Agents;Exploring+Deep+Learning;Building+with+Python;Creating+Art+Through+Code](https://readme-typing-svg.herokuapp.com?font=Georgia\&size=23\&duration=3500\&pause=1000\&color=C8A2E8\&center=true\&vCenter=true\&width=600\&lines=Exploring+Artificial+Intelligence;Exploring+Autoencoders;Learning+About+AI+Agents;Exploring+Deep+Learning;Building+with+Python;Creating+Art+Through+Code)" />
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Georgia&size=23&duration=3500&pause=1000&color=C8A2E8&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning;Exploring+Deep+Learning;Building+with+Python;Creating+Art+Through+Code](https://readme-typing-svg.herokuapp.com?font=Georgia\&size=23\&duration=3500\&pause=1000\&color=C8A2E8\&center=true\&vCenter=true\&width=600\&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning;Exploring+Deep+Learning;Building+with+Python;Creating+Art+Through+Code)" />
 
 \</div>
 
@@ -18,9 +18,8 @@
 
 I'm a Computer Science and AI Engineering student interested in the intersection of technology and creativity.
 
-- Exploring Artificial Intelligence
+- Exploring Artificial Intelligence & Machine Learning
 - Learning Deep Learning and neural networks
-- Exploring Autoencoders and AI Agents
 - Exploring Data Engineering and Software Development
 - Working with Python, Java, C++, HTML, CSS and JavaScript
 - A beginner in IoT & Embedded Systems
@@ -35,7 +34,9 @@ I'm a Computer Science and AI Engineering student interested in the intersection
 
 \<p>\<i>Creative coding · Digital art\</i>\</p>
 
-\</td> \</tr> \</table>
+\</td>
+\</tr>
+\</table>
 
 ---
 
@@ -95,8 +96,7 @@ An intelligent agriculture project exploring AI and software architecture.
 
 Exploring machine learning for anomaly detection in high-volume ETL pipelines.
 
-\</td>
-\<td width="50%" valign="top">
+\</td> \<td width="50%" valign="top">
 
 ### NLP & AI Experiments
 
