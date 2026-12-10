@@ -52,10 +52,6 @@ I'm a Computer Science and AI Engineering student interested in the intersection
 
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
 
-**IoT & Embedded Systems**
-
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
-
 **Tools & Development**
 
 <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,docker,django,fastapi" />
