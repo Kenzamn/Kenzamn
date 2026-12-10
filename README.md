@@ -29,10 +29,10 @@ I'm a Computer Science and AI Engineering student interested in the intersection
 <td width="40%" align="center" valign="middle">
 
 <a href="https://www.instagram.com/reel/DgndtvPi1Eo/">
-  <img src="https://i.ibb.co/BHF8zH4x/IMG-20261207-155659-123.jpg" alt="IMG 20261207 155659 123" border="0">
+  <img src="https://i.ibb.co/BHF8zH4x/IMG-20261207-155659-123.jpg" alt="Galaxy drawn in ASCII characters" border="0">
 </a>
 
-<p><i>Creative coding · Digital art</i></p>
+<p><i>Galaxy in ASCII · Creative coding</i></p>
 
 </td>
 </tr>
@@ -48,10 +48,12 @@ I'm a Computer Science and AI Engineering student interested in the intersection
 
 <img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css" />
 <br><br>
+
 **AI, Machine Learning & Deep Learning**
 
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
 <br><br>
+
 **Tools & Development**
 
 <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,docker,django,fastapi" />
