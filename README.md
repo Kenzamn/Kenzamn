@@ -47,11 +47,11 @@ I'm a Computer Science and AI Engineering student interested in the intersection
 **Programming Languages & Web Development**
 
 <img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css" />
-
+<br><br>
 **AI, Machine Learning & Deep Learning**
 
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
-
+<br><br>
 **Tools & Development**
 
 <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,docker,django,fastapi" />
